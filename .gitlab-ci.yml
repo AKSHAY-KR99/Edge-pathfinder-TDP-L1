@@ -1,0 +1,25 @@
+stages:
+  - build
+  - deploy
+
+build_image:
+  stage: build
+  tags:
+    - shared
+  only:
+    - pathfinder-prod
+  script:
+    - VERSION=$(date +%Y-%m-%d-%H-%M)
+    - docker build -t avredgenetworks.azurecr.io/pathfinder/l1:$VERSION .
+    - docker push avredgenetworks.azurecr.io/pathfinder/l1:$VERSION
+
+#deploy_to_k8s:
+#  stage: deploy
+#  tags:
+#    - shared
+#  only:
+#    - pathfinder-prod
+#  script:
+#    - kubectl config use-context pf--prod--k8s-01
+#    - kubectl delete pods --field-selector status.phase=Failed -n default #Do some maintenance
+#    - kubectl rollout restart deployment/pf-prod-l1

@@ -1,0 +1,142 @@
+{
+  "test":{
+    "global_db": {
+      "db_type":"postgresql",
+      "username":"tdpl1",
+      "password":"testing",
+      "host":"localhost",
+      "port":5432,
+      "db_name":"tdp_global_db",
+      "isolation_level":"SERIALIZABLE",
+      "pool_size":20,
+      "max_overflow":0,
+      "pool_recycle":3600,
+      "pool_pre_ping":true
+    },
+    "db":{
+      "db_type":"postgresql",
+      "username":"tdpl1",
+      "password":"testing",
+      "host":"localhost",
+      "port":5432,
+      "db_name":"test_tenant_db",
+      "isolation_level":"SERIALIZABLE",
+      "pool_size":20,
+      "max_overflow":0,
+      "pool_recycle":3600,
+      "pool_pre_ping":true
+    },
+    "elastic":{
+      "db_type":"elastic",
+      "host":"http://localhost:9200",
+      "job_index":"pathfinder_job",
+      "candidate_index":"pathfinder_candidate"
+    },
+    "kv_store":{
+      "host":"localhost",
+      "port":6379,
+      "password":null,
+      "expiry":300,
+      "db":0
+    },
+    "minio":{
+      "access_key":"",
+      "secret_key":"",
+      "storage_url":"localhost:5334",
+      "region":"",
+      "bucket":"platform-dev",
+      "secured":0
+    },
+    "queue":{
+      "queue_type": "rabbitmq",
+      "rabbitmq_username":"",
+      "rabbitmq_password":"",
+      "rabbitmq_host":"",
+      "rabbitmq_port":"",
+      "celery_task_serializer":"",
+      "celery_result_serializer":"",
+      "celery_accept_content":"",
+      "celery_timezone":"",
+      "celery_enable_utc":""
+    },
+    "tasks": {
+      "skill_update_task": "",
+      "project_section_task": "",
+      "certificate_task": "",
+      "work_experience_update_task": "",
+      "title_update_task": "",
+      "domain_update_task": "",
+      "supply_update_queue": ""
+    }
+  },
+  "test1":{
+    "global_db": {
+      "db_type":"postgresql",
+      "username":"tdpl1",
+      "password":"testing",
+      "host":"localhost",
+      "port":5432,
+      "db_name":"tdp_global_db",
+      "isolation_level":"SERIALIZABLE",
+      "pool_size":20,
+      "max_overflow":0,
+      "pool_recycle":3600,
+      "pool_pre_ping":true
+    },
+    "db":{
+      "db_type":"postgresql",
+      "username":"tdpl1",
+      "password":"testing",
+      "host":"localhost",
+      "port":5432,
+      "db_name":"test1_tenant_db",
+      "isolation_level":"SERIALIZABLE",
+      "pool_size":20,
+      "max_overflow":0,
+      "pool_recycle":3600,
+      "pool_pre_ping":true
+    },
+    "elastic":{
+      "db_type":"elastic",
+      "host":"http://localhost:9200",
+      "job_index":"pathfinder_job",
+      "candidate_index":"pathfinder_candidate"
+    },
+    "kv_store":{
+      "host":"localhost",
+      "port":6379,
+      "password":null,
+      "expiry":300,
+      "db":0
+    },
+    "minio":{
+      "access_key":"",
+      "secret_key":"",
+      "storage_url":"localhost:5334",
+      "region":"",
+      "bucket":"platform-dev",
+      "secured":0
+    },
+    "queue":{
+      "queue_type": "rabbitmq",
+      "rabbitmq_username":"",
+      "rabbitmq_password":"",
+      "rabbitmq_host":"",
+      "rabbitmq_port":"",
+      "celery_task_serializer":"",
+      "celery_result_serializer":"",
+      "celery_accept_content":"",
+      "celery_timezone":"",
+      "celery_enable_utc":""
+    },
+    "tasks": {
+      "skill_update_task": "",
+      "project_section_task": "",
+      "certificate_task": "",
+      "work_experience_update_task": "",
+      "title_update_task": "",
+      "domain_update_task": "",
+      "supply_update_queue": ""
+    }
+  }
+}

@@ -1,0 +1,16 @@
+/.idea/*
+/.idea/scopes/*
+/.idea/vcs.xml
+/.idea/workspace.xml
+*.log
+*.pyc
+Pipfile.lock
+*.egg-info
+tags
+.vscode
+
+*/__pycache__/*
+
+__pycache__/
+
+app.pyc
